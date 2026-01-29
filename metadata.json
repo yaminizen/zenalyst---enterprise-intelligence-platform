@@ -1,0 +1,8 @@
+{
+  "name": "Zenalyst - Enterprise Intelligence Platform",
+  "description": "A sophisticated AI-driven data analytics and enterprise search platform that brings calm to complex data silos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
